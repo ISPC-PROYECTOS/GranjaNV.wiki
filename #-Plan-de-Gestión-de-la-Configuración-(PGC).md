@@ -19,7 +19,7 @@ El equipo adopta la convención de **Versionado Semántico (SemVer)** bajo la es
 El producto de software se estructura bajo una arquitectura desacoplada organizada dentro del repositorio en componentes y artefactos modulares:
 
 * **Componente Backend (`/backend`):** API REST desarrollada con el framework Django y Django REST Framework. Aloja la lógica de negocio, los esquemas de autenticación JWT y los modelos de datos transaccionales (`autenticacion`, `compras`). Gestiona sus dependencias mediante el archivo `requirements.txt`.
-* **Componente Frontend (`/frontend`):** Aplicación de página única (SPA) desarrollada en Angular. Estructurada modularmente en `core` (guards de autenticación, interceptores), `shared` (componentes reutilizables como Navbar y Footer) y `features` (vistas de login y compras). Gestiona sus dependencias mediante `package.json`.
+* **Componente Frontend (`/frontend`):** Aplicación de página única (SPA) desarrollada en Angular. Estructurada modularmente en `core` (guards de autenticación, interceptores), `shared` (componentes reutilizables como Navbar) y `features` (vistas de login y compras). Gestiona sus dependencias mediante `package.json`.
 * **Componente de Base de Datos:** Persistencia relacional estructurada mediante el motor PostgreSQL para el manejo transaccional de usuarios y finanzas/compras.
 * **Componente de Configuración y Documentación:** Gestión de entornos mediante variables locales (`.env`), archivos de seguimiento de cambios (`CHANGELOG.md`) y especificaciones del proyecto (`README.md`). *(Nota: La contenedorización mediante Docker se implementará formalmente en la etapa de predespliegue en la nube).*
 
