@@ -1,2 +1,2 @@
 Te invitamos a recorrer nuestro proyecto ABP: 
-[Plataforma "Web Granja Avícola NV" con Sistema de Gestión Integrado.](https://docs.google.com/document/d/1tG7EUe27XtNnekdQiT5Dy34KU--eWv5M99WTPdJpILg/edit?usp=sharing)
+[Plataforma "Web Granja Avícola NV" con Sistema de Gestión Integrado.](https://docs.google.com/document/d/1x2Zbth5lnsNZczL_NyZMulLdSqcyaH8-/edit?usp=sharing&ouid=109176111895598095135&rtpof=true&sd=true)
