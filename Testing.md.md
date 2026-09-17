@@ -1,5 +1,14 @@
 # Wiki: Plan de Pruebas de Software — Granja Avícola NV
 
+### **Documento Plan de Pruebas**
+[Plan de pruebas SharkCode](https://docs.google.com/document/d/1pNEyOEWIyBMiVicOxsQ6gkUhYzyN84m9/edit?usp=sharing&ouid=109315362059637986915&rtpof=true&sd=true)
+
+### **Planilla de casos de prueba**
+[Planilla de casos de prueba SharkCode](https://docs.google.com/spreadsheets/d/18pdXY55u_xG6MjSK50fvus4RVqLFw5mc/edit?usp=sharing&ouid=109315362059637986915&rtpof=true&sd=true)
+
+### **Reporte de Bugs**
+[Reporte de bugs SharkCode](https://docs.google.com/document/d/12oS38GPMDiaLaESf9ok-HGSTBpcHGM4w80sO655OpUA/edit?usp=sharing)
+
 ## 1. Información General y Equipo
 * **Proyecto:** Plataforma web Granja Avícola NV con sistema de gestión integrado.
 * **Organización de Desarrollo:** Shark Code.
