@@ -181,7 +181,7 @@ Estructura de vinculación entre Historias de Usuario, Casos de Prueba, código 
 - **Herramientas de evaluación:** `@axe-core/playwright` (meta: 0 violaciones `critical`/`serious`), Google Lighthouse (meta: $\ge 90$) y recorrido manual asistivo con lector de pantalla NVDA y teclado (Tab, Shift+Tab, Enter, Esc).
 - **Informe de Accesibilidad:** *[Enlace al informe consolidado / En construcción]*
 - **Bugs de Accesibilidad reportados:**
-  - Issue `#` - *[Enlace al Issue con etiqueta 'accesibilidad']*
+  - Issue `#` - *[[Enlace al Issue con etiqueta 'accesibilidad'](https://github.com/orgs/ISPC-PROYECTOS/projects/5/views/1?pane=issue&itemId=270190157&issue=ISPC-PROYECTOS%7CGranjaNV%7C67)]*
   - Issue `#` - *[Enlace al Issue con etiqueta 'accesibilidad']*
   - Issue `#` - *[Enlace al Issue con etiqueta 'accesibilidad']*
 
