@@ -186,7 +186,10 @@ Estructura de vinculación entre Historias de Usuario, Casos de Prueba, código 
 | **US-08** (Ventas/Pedidos) | `VP-07` | `backend/pedidos/tests.py::test_vp07_pedido_sin_cantidad_invalido`, `backend/test/api/Granja_NV_API_pedidos.json::VP-07 Pedido sin cantidad (cero)`  | *Pass* | - |
 | **US-08** (Ventas/Pedidos) | `VP-08` | `backend/pedidos/tests.py::test_vp08_pedido_cliente_inexistente`, `backend/test/api/Granja_NV_API_pedidos.json::VP-08 Pedido con cliente inexistente` | *Pass* | - |
 | **US-08** (Ventas/Pedidos) | `VP-09` | `backend/pedidos/tests.py::test_vp09_validacion_cantidades_invalidas`, `backend/test/api/Granja_NV_API_pedidos.json::VP-09 Validación de cantidades inválidas (Negativas)`  | *Pass* | - |
-| **US-10** (Landing Pública) | `LP-05` | `e2e/tests/test_accesibilidad.py::test_axe_landing`  | *Pendiente* | - |
+| **US-10** (Landing Pública) | `LP-01` | `backend/test/api/Granja_NV_API_reportes.json::PD-06 Pruebas API Recetas Landing`  | *Pass* | - |
+| **US-10** (Landing Pública) | `LP-04` | `checklist/accesibilidad::ACC-LP-04 (Lighthouse + NVDA manual)`  | *Pass* | Issue #67 (Desestimado por Stakeholder) |
+| **US-10** (Landing Pública) | `LP-04` | `checklist/accesibilidad::ACC-LP-04 (Lighthouse + NVDA manual)`  | *Pass* | - |
+| **US-10**  (Persistencia) | `PD-06` | `backend/test/api/Granja_NV_API.json::PD-06 Consulta de recetas desde MongoDB`  | *Pass* | - |
 
 *(La matriz se completará de forma progresiva conforme los integrantes fusionen sus Pull Requests en `dev`).*
 
