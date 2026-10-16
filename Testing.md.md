@@ -165,8 +165,8 @@ Estructura de vinculación entre Historias de Usuario, Casos de Prueba, código 
 
 | Historia de Usuario (HU) | Caso de Prueba (TC) | Test Automatizado (Archivo::Nombre)  | Resultado | Bug Asociado |
 | :--- | :--- | :---  | :---: | :---: |
-| **US-01** (Autenticación) | `AS-01` | `e2e/tests/test_auth.py::test_login_valido_admin`  | *Pendiente* | - |
-| **US-01** (Autenticación) | `AUT-BE-01` | `backend/autenticacion/tests/test_auth.py::test_jwt_login`  | *Pendiente* | - |
+| **US-01** (Autenticación) | `AS-01` | `backend/users/tests/test_auth.py::test_login_valido_admin`, `frontend/granjanv/src/app/features/auth/auth.spec.ts` | *Pass* | - |
+| **US-01** (Autenticación) | `AS-02` | `backend/users/tests/test_auth.py::test_login_credenciales_invalidas`, `e2e/tests/auth.spec.js` | *Pass* | - |
 | **US-03** (Producción) | `TC-01` | `backend/produccion/tests/test\_views.py::test\_recoleccion\_maples\_actualiza\_stock`, `tests/api/Granja\_NV\_API.json`, `backend/produccion/tests/e2e/test\_produccion\_mobile.py::test\_recoleccion\_mobile` | *Pass* | - |
 | **US-03** (Producción) | `TC-02` | `backend/produccion/tests/test\_views.py::test\_validacion\_cantidades\_negativas\_y\_permisos\_denegados`, `tests/api/Granja_NV_API.json` | *Pass* | - |
 | **US-03** (Producción) | `TC-03` | `backend/produccion/tests/test_views.py::test_registro_mortalidad_descuenta_censo_aves`, `tests/api/Granja\_NV\_API.json` | *Pass* | - |
