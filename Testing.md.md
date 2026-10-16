@@ -168,7 +168,15 @@ Estructura de vinculación entre Historias de Usuario, Casos de Prueba, código 
 | **US-01** (Autenticación) | `AS-01` | `e2e/tests/test_auth.py::test_login_valido_admin`  | *Pendiente* | - |
 | **US-01** (Autenticación) | `AUT-BE-01` | `backend/autenticacion/tests/test_auth.py::test_jwt_login`  | *Pendiente* | - |
 | **US-03** (Producción) | `TC-01` | `backend/produccion/tests/test_stock.py::test_recoleccion_suma_stock` | *Pendiente* | - |
-| **US-08** (Ventas/Pedidos) | `VP-02` | `tests/api/Granja_NV_API.json (POST /api/pedidos/)`  | *Pendiente* | - |
+| **US-08** (Ventas/Pedidos) | `VP-01` | `backend/pedidos/tests.py::test_vp01_alta_rapida_cliente`, `backend/test/api/Granja_NV_API_pedidos.json::VP-01 Alta rápida de cliente`, `frontend/granjanv/e2e/ventas-pedidos.spec.ts::VP-01: Alta rápida de cliente desde formulario`  | *Pass* | - |
+| **US-08** (Ventas/Pedidos) | `VP-02` | `backend/pedidos/tests.py::test_vp02_creacion_pedido`, `backend/test/api/Granja_NV_API_pedidos.json::VP-02 Creación de pedido`  | *Pass* | - |
+| **US-08** (Ventas/Pedidos) | `VP-03` | `backend/pedidos/tests.py::test_vp03_actualizacion_estado_entregado`, `backend/test/api/Granja_NV_API_pedidos.json::VP-03 Actualización de estado Entregado`, `frontend/granjanv/e2e/ventas-pedidos.spec.ts::VP-03: Actualización de estado “Entregado”`  | *Pass* | - |
+| **US-08** (Ventas/Pedidos) | `VP-04` | `backend/pedidos/tests.py::test_vp04_actualizacion_estado_cobrado`, `backend/test/api/Granja_NV_API_pedidos.json::VP-04 Actualización de estado Cobrado`, `frontend/granjanv/e2e/ventas-pedidos.spec.ts::VP-04: Actualización de estado “Cobrado” con confirmación de cierre`  | *Pass* | - |
+| **US-08** (Ventas/Pedidos) | `VP-05` | `backend/pedidos/tests.py::test_vp05_filtrado_pedidos_rango_fechas`, `backend/test/api/Granja_NV_API_pedidos.json::VP-05 Visualización de pedidos por rango de fechas`  | *Pass* | - |
+| **US-08** (Ventas/Pedidos) | `VP-06` | `backend/pedidos/tests.py::test_vp06_editar_pedido_creado`, `backend/test/api/Granja_NV_API_pedidos.json::VP-06 Editar un pedido creado`  | *Pass* | - |
+| **US-08** (Ventas/Pedidos) | `VP-07` | `backend/pedidos/tests.py::test_vp07_pedido_sin_cantidad_invalido`, `backend/test/api/Granja_NV_API_pedidos.json::VP-07 Pedido sin cantidad (cero)`  | *Pass* | - |
+| **US-08** (Ventas/Pedidos) | `VP-08` | `backend/pedidos/tests.py::test_vp08_pedido_cliente_inexistente`, `backend/test/api/Granja_NV_API_pedidos.json::VP-08 Pedido con cliente inexistente` | *Pass* | - |
+| **US-08** (Ventas/Pedidos) | `VP-09` | `backend/pedidos/tests.py::test_vp09_validacion_cantidades_invalidas`, `backend/test/api/Granja_NV_API_pedidos.json::VP-09 Validación de cantidades inválidas (Negativas)`  | *Pass* | - |
 | **US-10** (Landing Pública) | `LP-05` | `e2e/tests/test_accesibilidad.py::test_axe_landing`  | *Pendiente* | - |
 
 *(La matriz se completará de forma progresiva conforme los integrantes fusionen sus Pull Requests en `dev`).*
@@ -183,7 +191,9 @@ Estructura de vinculación entre Historias de Usuario, Casos de Prueba, código 
 - **Bugs de Accesibilidad reportados:**
   - Issue `67` - *https://github.com/ISPC-PROYECTOS/GranjaNV/issues/67* _(Desestimado)_
   - Issue `72` - *https://github.com/ISPC-PROYECTOS/GranjaNV/issues/72* _(Resuelto)_
-Estos son Bugs de Accesibilidad, no están asociados a casos de prueba de la planilla Test Case. 
+
+- Nota: Estos son Bugs de Accesibilidad, no están asociados a casos de prueba de la planilla Test Case.
+ *Agregar link del informe.*
 ---
 
 ## 5. Artefactos y Documentación Viva
