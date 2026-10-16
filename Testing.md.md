@@ -163,13 +163,13 @@ pytest e2e/tests/ --tracing=retain-on-failure
 
 Estructura de vinculación entre Historias de Usuario, Casos de Prueba, código automatizado y defectos:
 
-| Historia de Usuario (HU) | Caso de Prueba (TC) | Test Automatizado (Archivo::Nombre) | Capa | Resultado | Bug Asociado |
-| :--- | :--- | :--- | :--- | :---: | :---: |
-| **US-01** (Autenticación) | `AS-01` | `e2e/tests/test_auth.py::test_login_valido_admin` | UI / E2E | *Pendiente* | - |
-| **US-01** (Autenticación) | `AUT-BE-01` | `backend/autenticacion/tests/test_auth.py::test_jwt_login` | Backend | *Pendiente* | - |
-| **US-03** (Producción) | `TC-01` | `backend/produccion/tests/test_stock.py::test_recoleccion_suma_stock` | Backend | *Pendiente* | - |
-| **US-08** (Ventas/Pedidos) | `VP-02` | `tests/api/Granja_NV_API.json (POST /api/pedidos/)` | API | *Pendiente* | - |
-| **US-10** (Landing Pública) | `LP-05` | `e2e/tests/test_accesibilidad.py::test_axe_landing` | UI / ACC | *Pendiente* | - |
+| Historia de Usuario (HU) | Caso de Prueba (TC) | Test Automatizado (Archivo::Nombre)  | Resultado | Bug Asociado |
+| :--- | :--- | :---  | :---: | :---: |
+| **US-01** (Autenticación) | `AS-01` | `e2e/tests/test_auth.py::test_login_valido_admin`  | *Pendiente* | - |
+| **US-01** (Autenticación) | `AUT-BE-01` | `backend/autenticacion/tests/test_auth.py::test_jwt_login`  | *Pendiente* | - |
+| **US-03** (Producción) | `TC-01` | `backend/produccion/tests/test_stock.py::test_recoleccion_suma_stock` | *Pendiente* | - |
+| **US-08** (Ventas/Pedidos) | `VP-02` | `tests/api/Granja_NV_API.json (POST /api/pedidos/)`  | *Pendiente* | - |
+| **US-10** (Landing Pública) | `LP-05` | `e2e/tests/test_accesibilidad.py::test_axe_landing`  | *Pendiente* | - |
 
 *(La matriz se completará de forma progresiva conforme los integrantes fusionen sus Pull Requests en `dev`).*
 
