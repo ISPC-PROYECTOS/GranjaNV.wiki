@@ -167,7 +167,9 @@ Estructura de vinculación entre Historias de Usuario, Casos de Prueba, código 
 | :--- | :--- | :---  | :---: | :---: |
 | **US-01** (Autenticación) | `AS-01` | `e2e/tests/test_auth.py::test_login_valido_admin`  | *Pendiente* | - |
 | **US-01** (Autenticación) | `AUT-BE-01` | `backend/autenticacion/tests/test_auth.py::test_jwt_login`  | *Pendiente* | - |
-| **US-03** (Producción) | `TC-01` | `backend/produccion/tests/test_stock.py::test_recoleccion_suma_stock` | *Pendiente* | - |
+| **US-03** (Producción) | `TC-01` | `backend/produccion/tests/test\_views.py::test\_recoleccion\_maples\_actualiza\_stock`, `tests/api/Granja\_NV\_API.json`, `backend/produccion/tests/e2e/test\_produccion\_mobile.py::test\_recoleccion\_mobile` | *Pass* | - |
+| **US-03** (Producción) | `TC-02` | `backend/produccion/tests/test\_views.py::test\_validacion\_cantidades\_negativas\_y\_permisos\_denegados`, `tests/api/Granja_NV_API.json` | *Pass* | - |
+| **US-03** (Producción) | `TC-03` | `backend/produccion/tests/test_views.py::test_registro_mortalidad_descuenta_censo_aves`, `tests/api/Granja\_NV\_API.json` | *Pass* | - |
 | **US-08** (Ventas/Pedidos) | `VP-01` | `backend/pedidos/tests.py::test_vp01_alta_rapida_cliente`, `backend/test/api/Granja_NV_API_pedidos.json::VP-01 Alta rápida de cliente`, `frontend/granjanv/e2e/ventas-pedidos.spec.ts::VP-01: Alta rápida de cliente desde formulario`  | *Pass* | - |
 | **US-08** (Ventas/Pedidos) | `VP-02` | `backend/pedidos/tests.py::test_vp02_creacion_pedido`, `backend/test/api/Granja_NV_API_pedidos.json::VP-02 Creación de pedido`  | *Pass* | - |
 | **US-08** (Ventas/Pedidos) | `VP-03` | `backend/pedidos/tests.py::test_vp03_actualizacion_estado_entregado`, `backend/test/api/Granja_NV_API_pedidos.json::VP-03 Actualización de estado Entregado`, `frontend/granjanv/e2e/ventas-pedidos.spec.ts::VP-03: Actualización de estado “Entregado”`  | *Pass* | - |
