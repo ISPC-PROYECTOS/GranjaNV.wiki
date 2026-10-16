@@ -193,7 +193,7 @@ Estructura de vinculación entre Historias de Usuario, Casos de Prueba, código 
   - Issue `72` - *https://github.com/ISPC-PROYECTOS/GranjaNV/issues/72* _(Resuelto)_
 
 - Nota: Estos son Bugs de Accesibilidad, no están asociados a casos de prueba de la planilla Test Case.
- *Agregar link del informe.*
+ [Informe consolidado de Auditoria de accesibilidad](https://docs.google.com/document/d/1F5l6KBv81dQgByfNIgTnqpq6SItPx8jZE6gmVFeVhOk/edit?tab=t.0)
 ---
 
 ## 5. Artefactos y Documentación Viva
