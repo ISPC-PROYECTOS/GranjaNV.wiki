@@ -20,11 +20,11 @@
 ### Matriz de Roles y Responsabilidades
 | Integrante | Rol Principal | Módulo Asignado para Casos y Ejecución |
 | :--- | :--- | :--- |
-| **Jorge Marchisone** | Líder de Proyecto / QA | Capa de persistencia de datos (PostgreSQL / MongoDB) |
-| **Hebe Pereyra** | Líder de Pruebas / QA | Portal web público (Landing page) y elaboración del plan |
-| **Lautaro Barrera** | QA / Testing | Módulo de finanzas (compras y gastos operativos) |
-| **Mariela Suárez** | QA / Testing | Módulo de ventas y pedidos, elaboración del plan |
-| **Victoria Picco** | QA / Testing | Módulo de autenticación y seguridad, elaboración del plan |
+| **Jorge Marchisone** | Líder de Proyecto / QA | Capa de persistencia de datos (PostgreSQL / MongoDB) y pruebas automatizadas del módulo ‘Ventas y pedidos’|
+| **Hebe Pereyra** | Líder de Pruebas / QA | Portal web público (Landing page) y elaboración del plan y pruebas automatizadas del módulo ‘Gestión y reportes’|
+| **Lautaro Barrera** | QA / Testing | Módulo de finanzas (compras y gastos operativos) y pruebas automatizadas del módulo 'Producción'|
+| **Mariela Suárez** | QA / Testing | Módulo de ventas y pedidos, elaboración del plan y pruebas automatizadas del módulo 'Autenticación y seguridad'|
+| **Victoria Picco** | QA / Testing | Módulo de autenticación y seguridad, elaboración del plan y pruebas automatizadas del módulo 'Finanzas'|
 
 ---
 
@@ -56,6 +56,9 @@
 * **Pruebas de Seguridad y Roles:** Restricciones de acceso (Admin vs. Operario con acceso exclusivo a producción móvil y bloqueo 403 a finanzas).
 * **Pruebas de Responsividad / Mobile-First:** Validación estricta de usabilidad en dispositivos móviles para operarios de galpón.
 * **Pruebas de Regresión:** Reejecución tras correcciones o cambios en backend/frontend para evitar efectos colaterales.
+* **Pruebas automatizadas:** se implementarán pruebas de backend con Django REST Framework (APITestCase), pruebas de API con Postman y Newman, y pruebas end-to-end (E2E) con Playwright.
+* **Pruebas de accesibilidad:** se evaluará el cumplimiento de criterios WCAG 2.2 AA mediante axe-core, Lighthouse y verificaciones manuales de navegación por teclado, contraste y adaptación de la interfaz.
+* **Cobertura de código:** se utilizará coverage.py para analizar la cobertura de las pruebas automatizadas del backend.
 
 ---
 
@@ -170,6 +173,10 @@ Estructura de vinculación entre Historias de Usuario, Casos de Prueba, código 
 | **US-03** (Producción) | `TC-01` | `backend/produccion/tests/test\_views.py::test\_recoleccion\_maples\_actualiza\_stock`, `tests/api/Granja\_NV\_API.json`, `backend/produccion/tests/e2e/test\_produccion\_mobile.py::test\_recoleccion\_mobile` | *Pass* | - |
 | **US-03** (Producción) | `TC-02` | `backend/produccion/tests/test\_views.py::test\_validacion\_cantidades\_negativas\_y\_permisos\_denegados`, `tests/api/Granja_NV_API.json` | *Pass* | - |
 | **US-03** (Producción) | `TC-03` | `backend/produccion/tests/test_views.py::test_registro_mortalidad_descuenta_censo_aves`, `tests/api/Granja\_NV\_API.json` | *Pass* | - |
+| **US-05** (Finanzas/Compras) | `FI-01` | `backend/compras/tests.py::GastoAPITests::test_empleado_no_puede_crear_gasto`, `backend/test/api/Granja_NV_API_compras-finanzas.json::Empleado sin permisos (403)`, `backend/test/api/Granja_NV_API_compras-finanzas.json::Sin autenticación (401)` | *Pass* | - |
+| **US-05** (Finanzas/Compras) | `FI-02` | `backend/compras/tests.py::GastoAPITests::test_no_permite_crear_gasto_con_monto_negativo` | *Pass* | - |
+| **US-05** (Finanzas/Compras) | `FI-03` | `backend/compras/tests.py::GastoAPITests::test_no_permite_crear_gasto_con_monto_negativo` | *Pass* | - |
+| **US-05** (Finanzas/Compras) | `FI-05` | `backend/compras/tests.py::GastoAPITests::test_crear_gasto_como_administrador`, `backend/test/api/Granja_NV_API_compras-finanzas.json::Crear gasto (201)`, `backend/test/api/Granja_NV_API_compras-finanzas.json::Consultar gastos (200)`, `frontend/granjanv/e2e/finanzas.spec.ts::El administrador puede crear y visualizar un gasto` | *Pass* | - |
 | **US-08** (Ventas/Pedidos) | `VP-01` | `backend/pedidos/tests.py::test_vp01_alta_rapida_cliente`, `backend/test/api/Granja_NV_API_pedidos.json::VP-01 Alta rápida de cliente`, `frontend/granjanv/e2e/ventas-pedidos.spec.ts::VP-01: Alta rápida de cliente desde formulario`  | *Pass* | - |
 | **US-08** (Ventas/Pedidos) | `VP-02` | `backend/pedidos/tests.py::test_vp02_creacion_pedido`, `backend/test/api/Granja_NV_API_pedidos.json::VP-02 Creación de pedido`  | *Pass* | - |
 | **US-08** (Ventas/Pedidos) | `VP-03` | `backend/pedidos/tests.py::test_vp03_actualizacion_estado_entregado`, `backend/test/api/Granja_NV_API_pedidos.json::VP-03 Actualización de estado Entregado`, `frontend/granjanv/e2e/ventas-pedidos.spec.ts::VP-03: Actualización de estado “Entregado”`  | *Pass* | - |
@@ -194,8 +201,11 @@ Estructura de vinculación entre Historias de Usuario, Casos de Prueba, código 
   - Issue `67` - *https://github.com/ISPC-PROYECTOS/GranjaNV/issues/67* _(Desestimado)_
   - Issue `72` - *https://github.com/ISPC-PROYECTOS/GranjaNV/issues/72* _(Resuelto)_
 
-- Nota: Estos son Bugs de Accesibilidad, no están asociados a casos de prueba de la planilla Test Case.
- [Informe consolidado de Auditoria de accesibilidad](https://docs.google.com/document/d/1F5l6KBv81dQgByfNIgTnqpq6SItPx8jZE6gmVFeVhOk/edit?tab=t.0)
+
+**Nota:** Estos son bugs de accesibilidad, no están asociados a casos de prueba de la planilla Test Case.
+
+[Informe consolidado de Auditoría de Accesibilidad](https://docs.google.com/document/d/1F5l6KBv81dQgByfNIgTnqpq6SItPx8jZE6gmVFeVhOk/edit?tab=t.0)
+
 ---
 
 ## 5. Artefactos y Documentación Viva
