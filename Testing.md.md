@@ -198,16 +198,11 @@ Estructura de vinculación entre Historias de Usuario, Casos de Prueba, código 
 
 ## 5. Artefactos y Documentación Viva
 
--  **Plan de Pruebas:** [https://docs.google.com/document/d/1pNEyOEWIyBMiVicOxsQ6gkUhYzyN84m9/edit?usp=drive_link&ouid=109176111895598095135&rtpof=true&sd=true]
--  **Planilla de Test Cases:** [[Enlace a la Planilla de Test Cases en Google Sheets](https://docs.google.com/spreadsheets/d/18pdXY55u_xG6MjSK50fvus4RVqLFw5mc/edit?usp=drive_link&ouid=109176111895598095135&rtpof=true&sd=true)]
--  **Gestión Ágil:** Tablero Kanban con Milestone **Sprint 4** configurado en el repositorio.
+-  **Plan de Pruebas:** [Link](https://docs.google.com/document/d/1pNEyOEWIyBMiVicOxsQ6gkUhYzyN84m9/edit?usp=drive_link&ouid=109176111895598095135&rtpof=true&sd=true)
+-  **Planilla de Test Cases:** [Enlace a la Planilla de Test Cases en Google Sheets](https://docs.google.com/spreadsheets/d/18pdXY55u_xG6MjSK50fvus4RVqLFw5mc/edit?usp=drive_link&ouid=109176111895598095135&rtpof=true&sd=true)
+-  **Gestión Ágil:** [Tablero Kanban](https://github.com/orgs/ISPC-PROYECTOS/projects/5) con Milestone **Sprint 4** configurado en el repositorio.
 
 
-
-## 5. Entornos, Herramientas y Entregables
-* **Herramientas:** Postman, navegador web y DevTools, Git/GitHub.
-* **Entornos:** Angular local/pruebas, Django REST Framework local/pruebas, instancias cloud de PostgreSQL (Aiven) y MongoDB Atlas.
-* **Entregables:** Plan de pruebas formal, especificación de casos de prueba, matriz de defectos con evidencias, reportes de regresión e informe final de calidad.
 
 ---
 
