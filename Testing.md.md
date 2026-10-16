@@ -193,7 +193,7 @@ Estructura de vinculación entre Historias de Usuario, Casos de Prueba, código 
 | **US-10** (Landing Pública) | `LP-04` | `checklist/accesibilidad::ACC-LP-04 (Lighthouse + NVDA manual)`  | *Pass* | - |
 | **US-10**  (Persistencia) | `PD-06` | `backend/test/api/Granja_NV_API.json::PD-06 Consulta de recetas desde MongoDB`  | *Pass* | - |
 
-*(La matriz se completará de forma progresiva conforme los integrantes fusionen sus Pull Requests en `dev`).*
+
 
 ---
 
@@ -218,6 +218,7 @@ Estructura de vinculación entre Historias de Usuario, Casos de Prueba, código 
 -  **Plan de Pruebas:** [Link](https://docs.google.com/document/d/1pNEyOEWIyBMiVicOxsQ6gkUhYzyN84m9/edit?usp=drive_link&ouid=109176111895598095135&rtpof=true&sd=true)
 -  **Planilla de Test Cases:** [Enlace a la Planilla de Test Cases en Google Sheets](https://docs.google.com/spreadsheets/d/18pdXY55u_xG6MjSK50fvus4RVqLFw5mc/edit?usp=drive_link&ouid=109176111895598095135&rtpof=true&sd=true)
 -  **Gestión Ágil:** [Tablero Kanban](https://github.com/orgs/ISPC-PROYECTOS/projects/5) con Milestone **Sprint 4** configurado en el repositorio.
+-  **Likn a carpeta de evidencias: [ Fotos y reportes] (https://drive.google.com/drive/folders/1uj5j_-VaihFMnSxV-o2S3HWtBqws7_bQ?usp=sharing)
 
 
 
